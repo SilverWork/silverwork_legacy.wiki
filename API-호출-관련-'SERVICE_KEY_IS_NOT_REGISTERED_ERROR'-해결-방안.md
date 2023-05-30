@@ -9,4 +9,4 @@
 
 `JobList_response = requests.get(f'https://apis.data.go.kr/B552474/SenuriService/getJobList?serviceKey={SERVICE_KEY}&pageNo={pageNo}&numOfRows={numOfRows}').text.encode('utf-8')`
 
-위 이슈에 대해 추가적인 해결방법이 있으신 분들은 댓글로 남겨주세요~!
+위 이슈에 대해 추가적인 해결방법이 있으신 분들은 내용 추가 바랍니다~!

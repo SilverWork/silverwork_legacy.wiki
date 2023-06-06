@@ -7,7 +7,7 @@
 1. 키를 최대한 여러개 구비하여 API 요청하는 스크립트에 이용하기 → 병렬처리 극대화
 2. 쉬는 타이밍이 주기적인 경우에도 SERVICE ERROR 발생 할 수 있음
     - 쉬는 타이밍 관련 파이썬 라이브러리를 활용하자
-        ex. Exponential backoff retrial (지수적으로 쉬는 시간 늘리기 : 2초→ 4초→..)
+        - ex. Exponential backoff retrial (지수적으로 쉬는 시간 늘리기 : 2초→ 4초→..)
 
 ### (번외)
 3. 동기 vs 비동기 쓰레드
